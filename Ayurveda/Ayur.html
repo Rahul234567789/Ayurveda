@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ayuvela Ayurveda — Ayurvedic Dant Manjan</title>
+  <meta name="description" content="Ayuvela Ayurveda — Ayurvedic Dant Majan: 100% herbal oral care" />
+  <style>
+    :root{
+      --green:#1f7a4c;
+      --beige:#f6f2ea;
+      --accent:#f08a5d;
+      --muted:#657373;
+      --container:1100px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--beige);color:#102a2a;line-height:1.5}
+    .wrap{max-width:var(--container);margin:0 auto;padding:24px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{
+      width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--green),#2f9e66);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:18px
+    }
+
+    /* Highlight company name */
+    .brand div:first-child {
+      font-size: 24px;       /* Bigger text */
+      font-weight: 900;      /* Extra bold */
+      color: var(--green);   /* Highlight color */
+    }
+    .brand div:last-child {
+      font-size: 14px;       /* Tagline smaller */
+      color: var(--muted);
+    }
+
+    nav{display:flex;gap:16px}
+    nav a{color:var(--muted);text-decoration:none;font-weight:600}
+    .btn{background:var(--green);color:white;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:28px 0}
+    .hero h1{font-size:32px;margin:0 0 12px}
+    .hero p{margin:0 0 18px;color:var(--muted)}
+    .features{display:flex;gap:12px;flex-wrap:wrap}
+    .feature{background:white;padding:12px;border-radius:10px;box-shadow:0 6px 18px rgba(16,42,42,0.06);min-width:150px}
+
+    /* Product card */
+    .card{background:white;border-radius:14px;padding:18px;box-shadow:0 12px 30px rgba(16,42,42,0.06)}
+    .product-img{
+      height:250px;
+      border-radius:20px;
+      display:flex;align-items:center;justify-content:center;
+      margin-bottom:12px;
+      background:linear-gradient(135deg,#fff,#f7f7f7);
+      box-shadow:0 15px 35px rgba(0,0,0,0.1);
+      transform: rotate(-2deg);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .product-img img{
+      max-height:220px;max-width:100%;object-fit:contain;
+      border-radius:15px;
+      transform: rotate(2deg);
+      transition: transform 0.3s;
+    }
+    .product-img:hover{
+      transform: rotate(0deg) scale(1.05);
+      box-shadow:0 25px 50px rgba(0,0,0,0.15);
+    }
+    .product-img:hover img{
+      transform: rotate(0deg);
+    }
+
+    .price{font-size:20px;font-weight:800;color:var(--green)}
+    .buy{display:flex;gap:10px;margin-top:12px}
+
+    /* About & details */
+    section{padding:28px 0}
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    ul{margin:8px 0 0 18px}
+
+    /* Contact */
+    form{display:grid;gap:10px}
+    input,textarea{padding:10px;border-radius:8px;border:1px solid #e6e6e6}
+    button{background:var(--accent);color:white;padding:10px;border-radius:8px;border:none;font-weight:700}
+
+    /* Helpline */
+    .helpline{
+      margin-top:12px;
+      background:linear-gradient(90deg,#f08a5d,#f6d365);
+      color:white;
+      padding:12px;
+      border-radius:10px;
+      font-weight:700;
+      text-align:center;
+      box-shadow:0 6px 20px rgba(0,0,0,0.1);
+    }
+    .helpline span{margin:0 8px;display:inline-block}
+
+    /* Footer */
+    footer{padding:18px 0;color:var(--muted);font-size:14px;border-top:1px solid rgba(0,0,0,0.04);margin-top:20px}
+
+    /* Mobile */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      nav{display:none}
+      header{gap:12px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">AA</div>
+        <div>
+          <div>Ayuvela Ayurveda</div>
+          <div>Natural care for healthy smiles</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#product">Product</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn" href="#product">Buy Now</a>
+    </header>
+
+    <main id="home">
+      <div class="hero">
+        <div>
+          <h1>Ayurvedic Dant Manjan — Traditional oral care, modern trust</h1>
+          <p>Handcrafted herbal paste for strong gums, fresher breath, and natural cleaning — formulated with time-tested Ayurvedic ingredients.</p>
+          <div class="features">
+            <div class="feature">100% Herbal</div>
+            <div class="feature">No Fluorides / SLS</div>
+            <div class="feature">Made in India</div>
+          </div>
+
+          <section style="margin-top:18px">
+            <h3 style="margin:0 0 8px">Key benefits</h3>
+            <ul>
+              <li>Prevents gum bleeding</li>
+              <li>Natural whitening & cleaning</li>
+              <li>Fresh long-lasting breath</li>
+            </ul>
+          </section>
+        </div>
+
+        <div class="card" id="product">
+          <div class="product-img">
+            <img src="manjan image.jpg" alt="Ayurvedic Dant Majan">
+          </div>
+          <h2 style="margin:0">Ayurvedic Dant Manjan</h2>
+          <div style="color:var(--muted);font-size:14px;margin-top:6px">50g jar — herbal oral paste</div>
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-top:12px">
+            <div>
+              <div class="price">₹80</div>
+              <div style="font-size:12px;color:var(--muted)">Inclusive of all taxes</div>
+            </div>
+            <div class="buy">
+              <a class="btn" href="#contact" style="background:var(--green);">Order</a>
+              <button onclick="addToCart()" style="background:white;border:1px solid var(--green);color:var(--green);padding:10px;border-radius:8px;font-weight:700">Add to Cart</button>
+            </div>
+          </div>
+
+          <div style="margin-top:14px;color:var(--muted);font-size:14px">
+            <strong>Ingredients:</strong> Neem, Clove, Licorice, Triphala, Yashad bhasma (small quantity), Coconut oil base.
+          </div>
+        </div>
+      </div>
+
+      <section id="about">
+        <div class="grid-2">
+          <div class="card">
+            <h3>About Ayuvela Ayurveda</h3>
+            <p style="color:var(--muted)">Ayuvela Ayurveda combines traditional Ayurvedic knowledge with high-quality sourcing and gentle processing. Our goal is to bring safe, effective herbal products to daily life.</p>
+            <p style="margin:0;"><strong>Our promise:</strong> Transparent ingredients, cruelty-free, sustainable packaging.</p>
+          </div>
+
+          <div class="card">
+            <h3>How to use</h3>
+            <ol style="margin:8px 0 0 18px;color:var(--muted)">
+              <li>Use a pea-sized amount on a soft toothbrush.</li>
+              <li>Brush gently for 2 minutes, rinse thoroughly.</li>
+              <li>Use twice daily for best results.</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="card">
+          <h3>Customer reviews</h3>
+          <p style="color:var(--muted);margin:8px 0">"My gums feel healthier after a week — love the natural taste!" — Anjali</p>
+          <p style="color:var(--muted);margin:8px 0">"Nice herbal product, gentle on sensitive teeth." — Rohit</p>
+        </div>
+      </section>
+
+      <!-- <section id="contact">
+        <div class="card">
+          <h3>Contact / Order</h3>
+          <p style="color:var(--muted);margin:0 0 8px">Fill the form below to place an order — we'll reply with payment and delivery details.</p>
+          <form onsubmit="handleSubmit(event)">
+            <input type="text" name="name" placeholder="Your name" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <input type="tel" name="phone" placeholder="Phone (optional)">
+            <textarea name="message" rows="4" placeholder="Message: delivery address or questions"></textarea>
+            <button type="submit">Send order / enquiry</button>
+          </form> -->
+
+          <!-- Helpline Numbers -->
+          <div class="helpline">
+            Call / WhatsApp to place your order: 
+            <span>8630802632</span> | <span>9286317425</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+        <div>© <strong>Ayuvela Ayurveda</strong> — All rights reserved</div>
+        <div style="color:var(--muted);font-size:13px">Made with care • India</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    function addToCart(){
+      alert('Added Ayurvedic Dant Majan to cart (demo). To enable full cart & payments, I can add a backend or Stripe/Razorpay integration.');
+    }
+
+    // function handleSubmit(e){
+    //   e.preventDefault();
+    //   const form = e.target;
+    //   const data = {
+    //     name: form.name.value,
+    //     email: form.email.value,
+    //     phone: form.phone.value,
+    //     message: form.message.value
+    //   };
+    //   console.log('Order form submitted', data);
+    //   alert('Thanks, '+(data.name||'there')+'! Your enquiry has been noted. We will contact you soon.');
+    //   form.reset();
+    // }
+  </script>
+</body>
+</html>
